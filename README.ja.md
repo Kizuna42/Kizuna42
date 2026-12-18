@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/Kizuna42/Kizuna42/blob/main/README.md">English</a> · <a href="https://x.com/kishino_42">X</a> · <a href="https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md">作品一覧</a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub: 6,896 contributions in the last year. 26 public repositories, 101 pull requests and 89 merged in the last year. Languages by public commits: C 37.1%, TypeScript 25.0%, C++ 15.7%, Python 7.9%, HTML 7.1%, Other 7.1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub: 6,900 contributions in the last year. 26 public repositories, 102 pull requests and 90 merged in the last year. Languages by public commits: C 35.6%, TypeScript 24.0%, C++ 15.1%, Python 11.6%, HTML 6.8%, Other 6.8%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg"><img src="assets/section-work-light.svg" width="100%" alt="Selected work. 5 projects"></picture>
 <a href="https://github.com/Kizuna42/aburidashi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-aburidashi-dark.svg"><img src="assets/tile-aburidashi-light.svg" width="100%" alt="Aburidashi: Security tool. Finds prompt injections hidden in PDFs, Word files, web pages and Markdown. Nothing leaves your browser. TypeScript · Preact · pdf.js"></picture></a>
