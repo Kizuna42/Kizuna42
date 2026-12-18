@@ -1,0 +1,380 @@
+{
+  "_how": "Source for the profile images and both READMEs. Edit this file, then run python3 readme/build.py (Actions also runs it every morning and on push). Text inside images is English; README text has en and ja. Tiles pair up two per row; a tile with wide: true takes a full row. Links in the READMEs are absolute because the profile page does not resolve relative links.",
+  "user": "Kizuna42",
+  "hero": {
+    "name": "Kizuna Ishino",
+    "nameJa": "石野 絆",
+    "eyebrow": "Freelance engineer · 42 Tokyo",
+    "tagline": "I build web apps, search and LLM tools, from the interface down to the database.",
+    "chips": [
+      "TypeScript",
+      "Next.js",
+      "PHP / Laravel",
+      "Python",
+      "RAG / LLM apps",
+      "C / C++"
+    ]
+  },
+  "work": {
+    "title": "Selected work",
+    "note": "5 projects",
+    "items": [
+      {
+        "key": "aburidashi",
+        "name": "Aburidashi",
+        "url": "https://github.com/Kizuna42/aburidashi",
+        "wide": true,
+        "label": "Live",
+        "category": "Security tool",
+        "image": "shots/aburidashi.jpg",
+        "desc": "Finds prompt injections hidden in PDFs, Word files, web pages and Markdown. Nothing leaves your browser.",
+        "stack": "TypeScript · Preact · pdf.js",
+        "about": {
+          "en": "Shows text that a person cannot see but an AI still reads, right on the page.",
+          "ja": "人には見えず AI だけが読む文字を、ページの上に浮かび上がらせます。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Open the app",
+              "https://aburidashi.kizuna42.workers.dev"
+            ],
+            [
+              "How it works",
+              "https://github.com/Kizuna42/aburidashi/blob/HEAD/docs/DESIGN.md"
+            ]
+          ],
+          "ja": [
+            [
+              "アプリを開く",
+              "https://aburidashi.kizuna42.workers.dev"
+            ],
+            [
+              "仕組み",
+              "https://github.com/Kizuna42/aburidashi/blob/HEAD/docs/DESIGN.md"
+            ]
+          ]
+        }
+      },
+      {
+        "key": "fleamarket-app",
+        "name": "Fleamarket",
+        "url": "https://github.com/Kizuna42/fleamarket-app",
+        "category": "Marketplace app",
+        "image": "shots/fleamarket-app.jpg",
+        "desc": "From listing to checkout. When two buyers order at once, exactly one gets the item.",
+        "stack": "PHP · Laravel · MySQL",
+        "about": {
+          "en": "Purchase records stay consistent under concurrent orders.",
+          "ja": "2人が同時に注文しても、成立するのは1件です。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Concurrent order test",
+              "https://github.com/Kizuna42/fleamarket-app/blob/main/src/tests/mysql-purchase-race.php"
+            ]
+          ],
+          "ja": [
+            [
+              "同時注文のテスト",
+              "https://github.com/Kizuna42/fleamarket-app/blob/main/src/tests/mysql-purchase-race.php"
+            ]
+          ]
+        }
+      },
+      {
+        "key": "ROI",
+        "name": "ROI Studio",
+        "url": "https://github.com/Kizuna42/ROI",
+        "category": "Investment simulator",
+        "image": "shots/ROI.jpg",
+        "desc": "Change a monthly fee and see when it pays off. Chart, sensitivity and report share one model.",
+        "stack": "React · TypeScript",
+        "about": {
+          "en": "One calculation feeds the chart, the sensitivity analysis and the report.",
+          "ja": "グラフ・感度分析・レポートが同じ計算結果を使います。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Calculation model",
+              "https://github.com/Kizuna42/ROI/blob/main/src/models/ROICalculator.ts"
+            ]
+          ],
+          "ja": [
+            [
+              "計算モデル",
+              "https://github.com/Kizuna42/ROI/blob/main/src/models/ROICalculator.ts"
+            ]
+          ]
+        }
+      },
+      {
+        "key": "AIagent",
+        "name": "AIagent",
+        "url": "https://github.com/Kizuna42/AIagent",
+        "category": "Research assistant",
+        "image": "shots/AIagent.jpg",
+        "desc": "Answers with numbered sources you can open. The local demo needs no account or API key.",
+        "stack": "Next.js · TypeScript · Mastra",
+        "about": {
+          "en": "Every answer traces back to the document it came from.",
+          "ja": "回答の番号から出典をたどれます。アカウントや API キーなしで試せます。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Local search",
+              "https://github.com/Kizuna42/AIagent/blob/main/lib/research.ts"
+            ]
+          ],
+          "ja": [
+            [
+              "資料検索の実装",
+              "https://github.com/Kizuna42/AIagent/blob/main/lib/research.ts"
+            ]
+          ]
+        }
+      },
+      {
+        "key": "push_swap",
+        "name": "push_swap",
+        "url": "https://github.com/Kizuna42/push_swap",
+        "category": "Algorithm + visualizer",
+        "image": "shots/push_swap.jpg",
+        "desc": "Sorts integers with 11 stack operations, then replays every move in the browser.",
+        "stack": "C · JavaScript",
+        "about": {
+          "en": "Step through the C output and rewind to see why a move worked.",
+          "ja": "C が出力した手順を、ブラウザで1手ずつ進めたり戻したりできます。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Replay tests",
+              "https://github.com/Kizuna42/push_swap/blob/main/tests/replay.test.cjs"
+            ]
+          ],
+          "ja": [
+            [
+              "再生テスト",
+              "https://github.com/Kizuna42/push_swap/blob/main/tests/replay.test.cjs"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "school": {
+    "title": "42 Tokyo",
+    "note": "Core curriculum in C and C++",
+    "items": [
+      {
+        "key": "minishell",
+        "name": "minishell",
+        "url": "https://github.com/Kizuna42/minishell",
+        "category": "Shell",
+        "code": [
+          "minishell$ export COLOR=blue",
+          "minishell$ cat << END",
+          "> $COLOR",
+          "> END",
+          "blue"
+        ],
+        "desc": "A bash subset: lexer, AST parser and executor with pipes, redirections and here-docs.",
+        "stack": "C · readline",
+        "about": {
+          "en": "Interrupts and multiple here-documents are tested at a real prompt.",
+          "ja": "割り込みや複数のヒアドキュメントを、実際のプロンプトで確かめています。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Terminal tests",
+              "https://github.com/Kizuna42/minishell/blob/main/tests/interactive.py"
+            ]
+          ],
+          "ja": [
+            [
+              "端末テスト",
+              "https://github.com/Kizuna42/minishell/blob/main/tests/interactive.py"
+            ]
+          ]
+        }
+      },
+      {
+        "key": "ft_irc",
+        "name": "ft_irc",
+        "url": "https://github.com/Kizuna42/ft_irc",
+        "category": "IRC server",
+        "code": [
+          "JOIN #seminar",
+          "TOPIC #seminar :week one",
+          "MODE #seminar +i",
+          "INVITE learner #seminar",
+          "KICK #seminar learner :done"
+        ],
+        "desc": "One poll() loop serves every client: channels, invitations, kicks, topics and modes.",
+        "stack": "C++98 · poll()",
+        "about": {
+          "en": "Rooms, invitations and nickname changes, tested end to end on localhost.",
+          "ja": "入退室・招待・ニックネームの変更を、ローカルの会話テストで確かめられます。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Conversation tests",
+              "https://github.com/Kizuna42/ft_irc/blob/main/tests/conversation.py"
+            ]
+          ],
+          "ja": [
+            [
+              "会話テスト",
+              "https://github.com/Kizuna42/ft_irc/blob/main/tests/conversation.py"
+            ]
+          ]
+        }
+      },
+      {
+        "key": "cub3D",
+        "name": "cub3D",
+        "url": "https://github.com/Kizuna42/cub3D",
+        "category": "Raycasting engine",
+        "image": "shots/cub3D.jpg",
+        "desc": "A textured maze in first person, with a minimap and frame-rate-independent movement.",
+        "stack": "C · MiniLibX",
+        "about": {
+          "en": "Movement follows elapsed time, so speed does not depend on frame rate.",
+          "ja": "経過時間に応じて動くので、速さがフレームレートに左右されません。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Movement",
+              "https://github.com/Kizuna42/cub3D/blob/main/src/game/movement.c"
+            ]
+          ],
+          "ja": [
+            [
+              "移動の処理",
+              "https://github.com/Kizuna42/cub3D/blob/main/src/game/movement.c"
+            ]
+          ]
+        }
+      },
+      {
+        "key": "inception",
+        "name": "inception",
+        "url": "https://github.com/Kizuna42/inception",
+        "category": "Infrastructure",
+        "code": [
+          "$ make",
+          "$ make smoke",
+          "WordPress login returned HTTP 200"
+        ],
+        "desc": "WordPress, MariaDB and TLS nginx in Docker Compose, with secrets, volumes and health checks.",
+        "stack": "Docker · nginx · MariaDB",
+        "about": {
+          "en": "One command builds the stack; another checks the login page over TLS.",
+          "ja": "1つのコマンドで構築し、もう1つで TLS 越しにログイン画面の応答を確かめます。"
+        },
+        "proof": {
+          "en": [
+            [
+              "Makefile",
+              "https://github.com/Kizuna42/inception/blob/main/Makefile"
+            ],
+            [
+              "Compose file",
+              "https://github.com/Kizuna42/inception/blob/main/srcs/docker-compose.yml"
+            ]
+          ],
+          "ja": [
+            [
+              "Makefile",
+              "https://github.com/Kizuna42/inception/blob/main/Makefile"
+            ],
+            [
+              "Compose の定義",
+              "https://github.com/Kizuna42/inception/blob/main/srcs/docker-compose.yml"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "stack": [
+    [
+      "Languages",
+      [
+        "TypeScript",
+        "PHP",
+        "Python",
+        "C",
+        "C++"
+      ]
+    ],
+    [
+      "Web",
+      [
+        "Next.js",
+        "React",
+        "Preact",
+        "Laravel",
+        "Node.js"
+      ]
+    ],
+    [
+      "AI & search",
+      [
+        "RAG",
+        "Hybrid search",
+        "pgvector",
+        "PGroonga",
+        "Mastra",
+        "MCP"
+      ]
+    ],
+    [
+      "Data",
+      [
+        "PostgreSQL",
+        "MySQL",
+        "MariaDB"
+      ]
+    ],
+    [
+      "Infra",
+      [
+        "Docker",
+        "nginx",
+        "Cloudflare Workers",
+        "GitHub Actions",
+        "Linux"
+      ]
+    ],
+    [
+      "Testing",
+      [
+        "PHPUnit",
+        "Vitest",
+        "Playwright"
+      ]
+    ]
+  ],
+  "readme": {
+    "en": {
+      "links": "<a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/README.ja.md\">日本語</a> · <a href=\"https://x.com/kishino_42\">X</a> · <a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md\">All projects</a>",
+      "workIntro": "**Where to look first**",
+      "schoolIntro": "**Under the hood**",
+      "allProjects": "[Browse all 19 projects →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)"
+    },
+    "ja": {
+      "links": "<a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/README.md\">English</a> · <a href=\"https://x.com/kishino_42\">X</a> · <a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md\">作品一覧</a>",
+      "workIntro": "**最初に見てほしい箇所**",
+      "schoolIntro": "**もう少し中を見たい方へ**",
+      "allProjects": "[Webアプリ、システム、Cの基礎を含む全19作品 →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)"
+    }
+  }
+}

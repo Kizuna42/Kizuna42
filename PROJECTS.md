@@ -4,6 +4,9 @@
 
 ## Web · Webアプリ
 
+- **[aburidashi](https://github.com/Kizuna42/aburidashi)**　文書に隠されたAIへの指示を検出・表示<br>
+  Find prompt injections hidden in PDFs, Word files and web pages, in the browser.
+
 - **[fleamarket-app](https://github.com/Kizuna42/fleamarket-app)**　出品・注文確定・購入履歴<br>
   Follow an item from listing to a single confirmed order.
 
