@@ -1,0 +1,2 @@
+assets/*.svg linguist-generated=true -diff
+readme/glyphs.json linguist-generated=true -diff
