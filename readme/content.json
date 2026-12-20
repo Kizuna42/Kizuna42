@@ -368,13 +368,13 @@
       "links": "<a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/README.ja.md\">日本語</a> · <a href=\"https://x.com/kishino_42\">X</a> · <a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md\">All projects</a>",
       "workIntro": "**Where to look first**",
       "schoolIntro": "**Under the hood**",
-      "allProjects": "[Browse all 19 projects →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)"
+      "allProjects": "[Browse all {count} projects →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)"
     },
     "ja": {
       "links": "<a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/README.md\">English</a> · <a href=\"https://x.com/kishino_42\">X</a> · <a href=\"https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md\">作品一覧</a>",
       "workIntro": "**最初に見てほしい箇所**",
       "schoolIntro": "**もう少し中を見たい方へ**",
-      "allProjects": "[Webアプリ、システム、Cの基礎を含む全19作品 →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)"
+      "allProjects": "[Webアプリ、データ照合、システムなど全{count}作品を見る →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)"
     }
   }
 }

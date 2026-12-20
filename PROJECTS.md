@@ -19,6 +19,11 @@
 - **[Devotion](https://github.com/Kizuna42/Devotion)**　70日分の通読表と進捗の取り消し<br>
   Resume a 70-day reading plan and undo a checkmark.
 
+## Data tools · データ照合
+
+- **[tsunagime-csv-check](https://github.com/Kizuna42/tsunagime-csv-check)**　行数が同じ2つの一覧から、片方だけにあるIDと重複を検出<br>
+  Compare two ID lists locally and spot missing or duplicate IDs even when the row counts match.
+
 ## Graphics · 描画と整列
 
 - **[push_swap](https://github.com/Kizuna42/push_swap)**　整列手順の生成とブラウザ再生<br>

@@ -30,7 +30,7 @@
 - **[cub3D](https://github.com/Kizuna42/cub3D)** — Movement follows elapsed time, so speed does not depend on frame rate. [Movement](https://github.com/Kizuna42/cub3D/blob/main/src/game/movement.c)
 - **[inception](https://github.com/Kizuna42/inception)** — One command builds the stack; another checks the login page over TLS. [Makefile](https://github.com/Kizuna42/inception/blob/main/Makefile) · [Compose file](https://github.com/Kizuna42/inception/blob/main/srcs/docker-compose.yml)
 
-[Browse all 19 projects →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)
+[Browse all 20 projects →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)
 
 <a href="https://github.com/search?type=pullrequests&q=is%3Apr+is%3Apublic+author%3AKizuna42+-user%3AKizuna42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img src="assets/oss-light.svg" width="100%" alt="Open source pull requests: langchain-ai/langchainjs #12581 fix(core): throw OutputParserException from JsonOutputParser on invalid JSON (Open); docling-project/docling #6026 fix(asciidoc): keep content in a section that skips a heading level (Open); run-llama/llama_index #24995 fix(core): keep metadata out of SentenceEmbeddingOptimizer output text (Open); langchain-ai/langchainjs #12579 fix(core): stop ensureConfig writing into the caller&#x27;s metadata (Open); langchain-ai/langchainjs #12571 fix(core): keep trimMessages strategy &quot;first&quot; from editing the caller&#x27;s message (Open)"></picture></a>
 
