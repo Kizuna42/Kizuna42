@@ -1,7 +1,7 @@
 name: Profile images
 
-# Rebuild assets/*.svg and both READMEs from readme/content.json and public GitHub data:
-# every morning (JST), and whenever readme/ or this file changes on main.
+# Rebuild assets/*.svg and both READMEs from the project index, readme/ and public GitHub data
+# every morning (JST) and on changes to local inputs or this workflow on main.
 # It commits only when something changed. If readme/build.py stops, nothing is committed
 # and yesterday's images stay.
 on:
@@ -12,6 +12,7 @@ on:
     branches:
       - main
     paths:
+      - "PROJECTS.md"
       - "readme/**"
       - ".github/workflows/profile.yml"
 
@@ -34,6 +35,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # zizmor: ignore[artipacked] v7.0.1
         with:
           persist-credentials: true
+
+      - name: Test project index parsing
+        run: python3 -B readme/test_projects.py
 
       - name: Build images
         env:

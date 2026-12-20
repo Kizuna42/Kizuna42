@@ -557,12 +557,23 @@ def linked(url, name, alt, width='100%'):
 
 def project_count():
     """Count the projects in the public index, excluding profile links and unlisted repositories."""
-    with open(os.path.join(ROOT, 'PROJECTS.md'), encoding='utf-8') as f:
-        rows = [line for line in f if line.startswith('- **[')]
+    # Catch alternate Markdown list markers before checking the canonical row format.
+    item = re.compile(r'^\s*(?:[-*+]|\d{1,9}[.)])(?:[ \t]|$)')
     link = re.compile(rf'^- \*\*\[[^\]]+\]\(https://github\.com/{re.escape(USER)}/([\w.-]+)\)\*\*')
-    names = {m[1].lower() for row in rows if (m := link.match(row))}
-    if not names or len(names) != len(rows):
-        raise Stop('expected unique project links in PROJECTS.md')
+    names = set()
+    with open(os.path.join(ROOT, 'PROJECTS.md'), encoding='utf-8') as f:
+        for number, line in enumerate(f, 1):
+            if not item.match(line):
+                continue
+            match = link.match(line)
+            if not match:
+                raise Stop(f'PROJECTS.md:{number} expected - **[name](https://github.com/{USER}/repo)**')
+            name = match[1].lower()
+            if name in names:
+                raise Stop(f'PROJECTS.md:{number} duplicate project')
+            names.add(name)
+    if not names:
+        raise Stop('no projects in PROJECTS.md')
     return len(names)
 
 
