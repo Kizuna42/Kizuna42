@@ -29,9 +29,6 @@
 - **[push_swap](https://github.com/Kizuna42/push_swap)**　整列手順の生成とブラウザ再生<br>
   Replay a sequence of stack operations one move at a time.
 
-- **[cub3D](https://github.com/Kizuna42/cub3D)**　レイキャスティングと追従地図<br>
-  Explore a textured maze with a moving minimap.
-
 - **[Solong](https://github.com/Kizuna42/Solong)**　2Dゲームとマップの到達判定<br>
   Collect three crystals and unlock the exit in Lantern Keep.
 
@@ -46,19 +43,10 @@
 - **[philo](https://github.com/Kizuna42/philo)**　共有資源の制御と終了判定<br>
   Watch the dining philosophers coordinate meals and stop together.
 
-- **[inception](https://github.com/Kizuna42/inception)**　Docker Composeによる構築とデータ保持<br>
-  Rebuild a local WordPress stack while keeping its data.
-
-- **[NetPractice](https://github.com/Kizuna42/NetPractice)**　同梱シミュレーターでの経路確認<br>
-  Check one level or replay the ten bundled simulations.
-
 - **[pipex](https://github.com/Kizuna42/pipex)**　パイプ処理と終了値の照合<br>
   Compare a command pipeline with the shell’s output and exit status.
 
 ## C & C++ · 言語の基礎
-
-- **[cpp](https://github.com/Kizuna42/cpp)**　C++98でのクラス設計、例外、コンテナ操作<br>
-  Build the C++98 exercises, from the first program to container algorithms.
 
 - **[libft](https://github.com/Kizuna42/libft)**　文字列・メモリ・連結リストの実装<br>
   Exercise string, memory and linked-list routines.
@@ -68,6 +56,3 @@
 
 - **[get-next-line](https://github.com/Kizuna42/get-next-line)**　行単位の読み込みとファイルごとの状態保持<br>
   Read alternating file descriptors and preserve the final line.
-
-- **[42Piscine](https://github.com/Kizuna42/42Piscine)**　Cの基礎課題と動作確認<br>
-  Try small C exercises and compare their output.
