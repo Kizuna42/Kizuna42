@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/Kizuna42/Kizuna42/blob/main/README.md">English</a> · <a href="https://x.com/kishino_42">X</a> · <a href="https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md">作品一覧</a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub: 7,427 contributions in the last year. 18 public repositories, 113 pull requests and 90 merged in the last year. Languages by public commits: C 38.5%, TypeScript 37.7%, Python 6.9%, PHP 6.2%, C++ 5.4%, Other 5.4%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub: 7,586 contributions in the last year. 19 public repositories, 119 pull requests and 94 merged in the last year. Languages by public commits: TypeScript 43.0%, C 35.2%, Python 6.3%, PHP 5.6%, C++ 4.9%, Other 4.9%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg"><img src="assets/section-work-light.svg" width="100%" alt="Selected work. 5 projects"></picture>
 <a href="https://github.com/Kizuna42/aburidashi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-aburidashi-dark.svg"><img src="assets/tile-aburidashi-light.svg" width="100%" alt="Aburidashi: Security tool. Finds prompt injections hidden in PDFs, Word files, web pages and Markdown. Nothing leaves your browser. TypeScript · Preact · pdf.js"></picture></a>
@@ -29,7 +29,7 @@
 
 [Webアプリ、データ照合、システムなど全15作品を見る →](https://github.com/Kizuna42/Kizuna42/blob/main/PROJECTS.md)
 
-<a href="https://github.com/search?type=pullrequests&q=is%3Apr+is%3Apublic+author%3AKizuna42+-user%3AKizuna42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img src="assets/oss-light.svg" width="100%" alt="Open source pull requests: python-pillow/Pillow #10982 Restore palette when rewinding APNG images (Merged); pygments/pygments #3656 Matlab: recognize indented functions and properties after a blank line (Open); chartjs/Chart.js #12710 fix(decimation): handle NaN values (Open); terser/terser #1835 fix: respect labelled `continue` in reduce_vars of `for` and `do-while` loops (Open); axios/axios #11598 fix(form-data): serialize objects inside top-level key[] arrays (Open)"></picture></a>
+<a href="https://github.com/search?type=pullrequests&q=is%3Apr+is%3Apublic+author%3AKizuna42+-user%3AKizuna42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img src="assets/oss-light.svg" width="100%" alt="Open source pull requests: solidjs/solid #5598 fix(web): no text separators inside title, textarea, style and script (Open); lobehub/lobehub #25623 🐛 fix(openapi): keep fields that a PATCH request leaves out (Open); python-pillow/Pillow #10982 Restore palette when rewinding APNG images (Merged); pygments/pygments #3656 Matlab: recognize indented functions and properties after a blank line (Open); chartjs/Chart.js #12710 fix(decimation): handle NaN values (Open)"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack. Languages: TypeScript, PHP, Python, C, C++. Web: Next.js, React, Preact, Laravel, Node.js. AI &amp; search: RAG, Hybrid search, pgvector, PGroonga, Mastra, MCP. Data: PostgreSQL, MySQL, MariaDB. Infra: Docker, nginx, Cloudflare Workers, GitHub Actions, Linux. Testing: PHPUnit, Vitest, Playwright"></picture>
 
